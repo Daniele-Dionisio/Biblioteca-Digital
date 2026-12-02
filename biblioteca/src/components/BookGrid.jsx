@@ -1,10 +1,12 @@
-export default function BookGrid() {
+import BookCard from "@/components/BookCard";
+
+export default function BookGrid({ books, generoAtivo }) {
+  const visiveis = generoAtivo === "Todos" ? books : books.filter((b) => b.genre === generoAtivo);
+
   return (
     <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 md:grid-cols-3">
-      {Array.from({ length: 6 }, (_, i) => (
-        <div key={i} className="h-40 rounded-xl border border-stone-200 bg-white p-4 text-stone-400">
-          Livro {i + 1}
-        </div>
+      {visiveis.map((book) => (
+        <BookCard key={book.id} book={book} />
       ))}
     </div>
   );
