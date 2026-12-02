@@ -1,3 +1,5 @@
+import { Button } from "@/components/ui/button";
+
 export default function FilterBar({ genres, generoAtivo, onChange }) {
   const opcoes = ["Todos", ...genres];
   return (
@@ -5,18 +7,15 @@ export default function FilterBar({ genres, generoAtivo, onChange }) {
       {opcoes.map((genero) => {
         const ativo = genero === generoAtivo;
         return (
-          <button
+          <Button
             key={genero}
+            size="sm"
+            variant={ativo ? "default" : "outline"}
             aria-pressed={ativo}
             onClick={() => onChange(genero)}
-            className={`rounded-md border px-3 py-1 text-sm transition-colors focus:ring-2 focus:ring-emerald-600 focus:outline-none ${
-              ativo
-                ? "border-emerald-700 bg-emerald-700 text-white"
-                : "border-stone-300 bg-white hover:bg-emerald-50"
-            }`}
           >
             {genero}
-          </button>
+          </Button>
         );
       })}
     </nav>
