@@ -17,7 +17,7 @@ export default function ActivityPanel() {
       <CardContent className="space-y-3">
         <h2 className="font-semibold">Atividade recente</h2>
         {atividades.length === 0 ? (
-          <p className="text-sm text-muted-foreground">Nada por aqui ainda.</p>
+          <p className="text-sm text-muted-foreground">Nada por aqui</p>
         ) : (
           <ul className="space-y-1 text-sm">
             {atividades.map((a, i) => (

@@ -6,7 +6,7 @@ export default function Header({ totalEmprestimos, tema, onToggleTema }) {
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-4">
         <div>
           <h1 className="text-xl font-bold tracking-tight">Biblioteca Vibe</h1>
-          <span className="hidden text-sm text-stone-800 sm:inline dark:text-stone-400">
+          <span className="hidden text-sm text-stone-700 sm:inline dark:text-stone-400">
             Especialista em emprestimo de livros
           </span>
         </div>

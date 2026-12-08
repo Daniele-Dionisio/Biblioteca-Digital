@@ -1,4 +1,3 @@
-
 const listeners = new Set();
 
 /**

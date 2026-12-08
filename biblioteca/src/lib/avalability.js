@@ -1,6 +1,7 @@
 /**
- * @param {{available: boolean}} book
- * @returns {Promise<boolean>}
+ 
+* @param {{available: boolean}} book
+ @returns {Promise<boolean>}
  */
 export function consultarDisponibilidade(book) {
   return new Promise((resolve) => {
@@ -10,6 +11,6 @@ export function consultarDisponibilidade(book) {
 
 export function demonstrarEventLoop() {
   setTimeout(() => console.log("macrotask"), 0); 
-  Promise.resolve().then(() => console.log("microtask"));
-  console.log("sincrono"); 
+  Promise.resolve().then(() => console.log("microtask")); 
+  console.log("sincrono");
 }

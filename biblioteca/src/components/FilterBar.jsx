@@ -1,5 +1,4 @@
 import { Button } from "@/components/ui/button";
-
 export default function FilterBar({ genres, generoAtivo, onChange }) {
   const opcoes = ["Todos", ...genres];
   return (

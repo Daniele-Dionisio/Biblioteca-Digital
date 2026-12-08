@@ -12,7 +12,7 @@ import { Button } from "@/components/ui/button";
 
 export default function App() {
   const [generoAtivo, setGeneroAtivo] = useState("Todos");
-  const [emprestimos, setEmprestimos] = useState([]); 
+  const [emprestimos, setEmprestimos] = useState([]);
   const [tema, setTema] = useState("light");
   const [mostrarAtividade, setMostrarAtividade] = useState(true);
 
@@ -25,7 +25,7 @@ export default function App() {
 
   function emprestar(book) {
     if (!book.available || emprestimos.includes(book.id)) return;
-    setEmprestimos((anteriores) => [...anteriores, book.id]); // imutável
+    setEmprestimos((anteriores) => [...anteriores, book.id]);
     emit(`Livro emprestado: ${book.title}`);
   }
 
@@ -37,7 +37,7 @@ export default function App() {
 
   return (
     <div className={tema === "dark" ? "dark" : ""}>
-      <div className="min-h-screen bg-blue-50 text-stone-900 dark:bg-stone-950 dark:text-stone-100">
+      <div className="min-h-screen bg-blue-100 text-stone-900 dark:bg-stone-950 dark:text-stone-100">
         <Header
           totalEmprestimos={emprestimos.length}
           tema={tema}
